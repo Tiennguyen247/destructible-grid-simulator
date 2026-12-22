@@ -18,8 +18,7 @@ destructible-grid-simulator/
 ├── main.py               # DestructibleGridApp (UIController, controls, click wiring)
 ├── grid_model.py         # Block, DamageResult, GridManager (2D list source of truth)
 ├── grid_view.py          # GridRenderer (Canvas rendering & pixel-to-cell mapping)
-├── test_grid_stage2.py   # Console checks for dimensions, independence, bounds, reset
-└── test_grid_stage3.py   # Console checks for damage, clamping, destruction, guards
+
 ```
 
 ## Setup & Run
