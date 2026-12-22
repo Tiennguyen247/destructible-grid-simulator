@@ -31,14 +31,6 @@ python -m tkinter
 
 # Run the simulator
 python main.py
-```
-
-### Console Verification Scripts
-
-```bash
-python test_grid_stage2.py
-python test_grid_stage3.py
-```
 
 ## Controls
 
@@ -66,7 +58,4 @@ Update these lists based on what you actually execute in your current session:
   - Fixed `640x480` canvas size can crowd large grids (such as `30x30`).
   - Uniform starting HP only (no per-block variants or single-block regeneration yet).
   - Screenshots/recording not yet attached.
-
-## Demo
-
-Add a screenshot or short screen recording here once captured.
+```
